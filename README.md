@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Hi, I'm Goshen
 
-<!--
-**goshen07-dev/goshen07-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer (Python/Django)
 
-Here are some ideas to get you started:
+## 🚀 Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌍 StarMediaBlog  
+  https://starmediablog.onrender.com  
+
+- 🤝 VolunteerConnect Africa  
+  https://volunteerconnect-africa.onrender.com  
+
+## 🛠 Tech Stack
+
+Python • Django • DRF • PostgreSQL  
+HTML • CSS • JavaScript • Bootstrap  
+Render • Cloudinary • Git  
+
+## 📩 Contact
+
+Open to freelance & collaboration.
